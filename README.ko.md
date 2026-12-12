@@ -83,4 +83,4 @@ if ($flashExit -eq 1) {
 ## 라이선스
 
 MIT. [LICENSE](LICENSE)를 참고하세요.
-인스타그램: [@gyulbit.music](https://www.instagram.com/gyulbit.music/)
+인스타그램: [@gyulbit.music](https://www.instagram.com/gyulbit.music/) · X: [@gyulbit_music](https://x.com/gyulbit_music) · 유튜브: [@gyulbit_music](https://www.youtube.com/@gyulbit_music)
